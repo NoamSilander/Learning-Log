@@ -264,3 +264,21 @@ I'm gonna fill this in later
 - The `.splitlines()` string method. It takes a string, and cuts it into a list at line breaks.
 
 ***4h spent***
+
+## 20.11.2026 - 26.11.2026
+
+I was sick so I couldn't really work on my skills, but I feel good enough to work tomorrow.
+
+## 27.11.2026
+
+***Python #15***
+
+***10:51*** I continued working on the typing speed tester
+
+***13:03*** College ended so I'm returning home. I managed to add sentence deletion.
+
+***Things I learned:***
+- To make a dynamic range (for example) into a list, you need to use `list(range(1, end + 1))`
+- The `map` function. it takes a function, and an iterable, and applies the function to every item in the sequence. (e.g. turning each number in `range` into a string `number_list = list(map(str, range(1, 4)))`)
+
+***2h spent***
