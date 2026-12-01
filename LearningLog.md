@@ -282,3 +282,19 @@ I was sick so I couldn't really work on my skills, but I feel good enough to wor
 - The `map` function. it takes a function, and an iterable, and applies the function to every item in the sequence. (e.g. turning each number in `range` into a string `number_list = list(map(str, range(1, 4)))`)
 
 ***2h spent***
+
+## 01.12.2026
+
+***Python #16***
+
+***10:57*** I continued working on the typing speed tester
+
+***14:36*** College ended so I'm returning home. I got a ton done today and the typing speed tester is close to done
+
+***Things I learned:***
+- You can write `return bool(variable)` and it returns either `True` or `False` directly
+- Use `r+` for reading a file, then rewriting. After reading, use `f.seek(0)` to reset the cursos position from the end back to the beginning.
+- `.truncate()` gets the current cursor position and deletes anything after it.
+- `=` works with every operator, not just `+`. E.g. `-=, *=, /=, //=, %=, **=`.
+
+***3.7h spent***
