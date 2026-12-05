@@ -298,3 +298,20 @@ I was sick so I couldn't really work on my skills, but I feel good enough to wor
 - `=` works with every operator, not just `+`. E.g. `-=, *=, /=, //=, %=, **=`.
 
 ***3.7h spent***
+
+## 04.12.2026
+
+Due to external factors, I am not always able to work daily on this. It is not me being lazy.
+
+***Python #17***
+
+***10:49*** I continued working on the typing speed tester
+
+***13:44*** College ended so I'm returning home, still not done
+
+***Things I learned:***
+- The `time.perf_counter` from the `time` module. It captures an abstract point in time, and is useless by itself. But by assigning a variable at the start, at the end, and then subtracting the end from the start you get the amount of time passed between the 2 function calls. E.g. `start = time.perf_counter(), "code here", end = time.perf_counter(), total_time = end - start`
+- The `round` function. It's structured `round(target, amount_of_decimals)` E.g. `point = 1.5436, round(point, 2)` returns `1.54`
+- The `.sample` function from the `random` module. It takes a sequence and an amount, then returns a list of that amount of random !!NON REPEATING!! items from the list. E.g `random_list = random.sample(clean_list, len(clean_list))`
+
+***3h spent***
